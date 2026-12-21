@@ -11,7 +11,7 @@ Self-hosted personal finance: SQLite on desktop, home server and phone; bring-yo
 A Hermes Desktop learning workspace: researches a topic, plans a course at the length you ask for, writes the lessons and grades what you learned.
 
 ### [Ops Desk](https://github.com/DeseretSaint/ops-desk) · Python · SQLite
-A local-first operations dashboard — goals, pipeline, clients & AR, decisions and the day's plan in one SQLite file. Demo data only.
+A local-first operations dashboard — goals, pipeline, clients & AR, decisions, the day's plan and an append-only event log in one SQLite file, with a small read-only JSON API. Demo data only.
 
 ### [Ghostway](https://github.com/DeseretSaint/ghostway) · JavaScript
 Open-source turn-by-turn navigation that routes around ALPR cameras by default.
