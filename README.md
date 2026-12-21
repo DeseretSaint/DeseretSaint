@@ -1,16 +1,21 @@
-## Hi there 👋
+# Keaton Brumley
 
-<!--
-**DeseretSaint/DeseretSaint** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [Deseret Marketing](https://deseretmarketing.com) — a Utah studio that builds websites, web platforms and automation. I build the whole thing: data model, backend, interface.
 
-Here are some ideas to get you started:
+**Selected work** — all active works in progress, not finished products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Open Finance](https://github.com/DeseretSaint/open-finance) · TypeScript
+Self-hosted personal finance: SQLite on desktop, home server and phone; bring-your-own Plaid keys; an MCP agent layer with tiered permissions.
+
+### [Coursebook](https://github.com/DeseretSaint/hermes-classroom) · Python
+A Hermes Desktop learning workspace: researches a topic, plans a course at the length you ask for, writes the lessons and grades what you learned.
+
+### [Ops Desk](https://github.com/DeseretSaint/ops-desk) · Python · SQLite
+A local-first operations dashboard — goals, pipeline, clients & AR, decisions and the day's plan in one SQLite file. Demo data only.
+
+### [Ghostway](https://github.com/DeseretSaint/ghostway) · JavaScript
+Open-source turn-by-turn navigation that routes around ALPR cameras by default.
+
+---
+
+[keaton@deseretmarketing.com](mailto:keaton@deseretmarketing.com) · [deseretmarketing.com](https://deseretmarketing.com)
