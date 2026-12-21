@@ -1,6 +1,6 @@
-# Keaton Brumley
+# Founder of Deseret Marketing
 
-Founder of [Deseret Marketing](https://deseretmarketing.com) — a Utah studio that builds websites, web platforms and automation. I build the whole thing: data model, backend, interface.
+[Deseret Marketing](https://deseretmarketing.com) — a Utah studio that builds websites, web platforms and automation. I build the whole thing: data model, backend, interface.
 
 **Selected work** — all active works in progress, not finished products.
 
@@ -18,4 +18,4 @@ Open-source turn-by-turn navigation that routes around ALPR cameras by default.
 
 ---
 
-[keaton@deseretmarketing.com](mailto:keaton@deseretmarketing.com) · [deseretmarketing.com](https://deseretmarketing.com)
+[hello@deseretmarketing.com](mailto:hello@deseretmarketing.com) · [deseretmarketing.com](https://deseretmarketing.com)
