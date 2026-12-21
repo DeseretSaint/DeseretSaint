@@ -16,6 +16,8 @@ A local-first operations dashboard — goals, pipeline, clients & AR, decisions 
 ### [Ghostway](https://github.com/DeseretSaint/ghostway) · JavaScript
 Open-source turn-by-turn navigation that routes around ALPR cameras by default.
 
+**Stack:** TypeScript · Node · React / Next · SQLite · Postgres · Supabase · Python
+
 ---
 
 [hello@deseretmarketing.com](mailto:hello@deseretmarketing.com) · [deseretmarketing.com](https://deseretmarketing.com)
